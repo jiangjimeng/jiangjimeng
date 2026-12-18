@@ -94,6 +94,6 @@
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=002FA7&height=120&section=footer&text=Hardware%20first.%20Agents%20second.%20Ship%20it%20live.&fontSize=20&fontColor=ffffff)
+![footer](footer.png)
 
 </div>
