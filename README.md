@@ -1,60 +1,99 @@
 <div align="center">
 
-![Jiaming — Hardware · IoT · AI Agents](banner.png)
+![Jiang — IoT · Embedded · AI Agents](banner.png)
 
-# 嗨，我是嘉明 👋
+# 嗨，我是 Jiang 👋
 
-**📍 银川 · 物联网工程大四 · 嵌入式 × IoT × AI Agent 构建者**
+**📍 银川 · 物联网工程大四 · Embedded × IoT × AI Agent Builder**
 
 白天调板子，晚上写 Agent。把传感器、单片机和大模型接到一起，做能真正跑起来的东西——不做演示品，做活产品。
 
-![STM32](https://img.shields.io/badge/STM32-0B1026?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![ESP8266](https://img.shields.io/badge/ESP8266-0B1026?style=for-the-badge&logo=espressif&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0B1026?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1026?style=for-the-badge&logo=javascript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-0B1026?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0B1026?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-0B1026?style=for-the-badge&logo=yolo&logoColor=white)
-![Android](https://img.shields.io/badge/Android-0B1026?style=for-the-badge&logo=android&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-002FA7?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![ESP8266](https://img.shields.io/badge/ESP8266-002FA7?style=for-the-badge&logo=espressif&logoColor=white)
+![Python](https://img.shields.io/badge/Python-002FA7?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-002FA7?style=for-the-badge&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-002FA7?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-002FA7?style=for-the-badge&logo=openjdk&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-002FA7?style=for-the-badge&logo=yolo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-002FA7?style=for-the-badge&logo=android&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 活产品 / 项目
+## 🚀 Live products
 
-这些都在运行、已发布或已正式提交比赛，不是练习仓库。
+已经上线、发布或正式提交比赛的东西，不是练习仓库。
 
-| 项目 | 是什么 | 链接 |
+- 🎮 **[Signal Keeper / 守信号](https://opengame.io/g/z6knykp3rz)** — 列车调度益智游戏：颜色对应站台，按键或点击扳道岔。OpenGame Game Jam #1 已发布参赛（SUB-19058）
+- 🧾 **[ActionLedger](https://devpost.com/software/actionledger)** — Confluence 会议账本：决策、负责人、截止日期，未派单任务自动标记评分。Atlassian Forge + Rovo Agent + MCP，Codegeist 2026 已提交
+- 🛡️ **[SenseGuard Lab](https://devpost.com/software/senseguard-lab)** — IoT 实验室异常与门禁审计：STM32 节点模拟、实时图表、健康分、告警账本、CSV 导出。GenHacks 已提交 · [仓库](https://github.com/jiangjimeng/senseguard-lab)
+- 🔎 **[Exposure](https://github.com/jiangjimeng/exposure-lin-factory)** — 软件暴露后端：部署版本、漏洞公告暴露、每日补丁计划。Dark Factory 已提交
+
+## 🔨 Currently building
+
+- 🤖 **Agent 应用线** — 解谜、预测、Agent 工具，持续参加 AI 活动与黑客松
+- 🛰️ **设备接 Agent** — 让嵌入式设备自己报告、自己告警、自己留账
+- 🎓 **毕业设计** — 基于 STM32 的实验室门禁密码识别
+
+## 🖼️ Showcase
+
+| 项目 | 一眼看懂 | 入口 |
 |---|---|---|
-| **Signal Keeper / 守信号** | 列车调度益智游戏，OpenGame Game Jam #1 已发布参赛（SUB-19058） | [▶ 试玩](https://opengame.io/g/z6knykp3rz) |
-| **ActionLedger** | Confluence 会议账本：决策、负责人、截止日期，未派单任务自动标记评分；Forge + Rovo Agent + MCP，Codegeist 2026 已提交 | [Devpost](https://devpost.com/software/actionledger) |
-| **SenseGuard Lab** | IoT 实验室异常与门禁审计：STM32 节点模拟、健康分、告警账本，GenHacks 已提交 | [Devpost](https://devpost.com/software/senseguard-lab) · [仓库](https://github.com/jiangjimeng/senseguard-lab) |
-| **Exposure** | 软件暴露后端：部署版本、漏洞公告暴露、每日补丁计划，Dark Factory 已提交 | [仓库](https://github.com/jiangjimeng/exposure-lin-factory) |
-| **AgentTrace Console** | AI Agent 执行轨迹与验证控制台 | [在线](https://jiangjimeng.github.io/agenttrace-console/) · [仓库](https://github.com/jiangjimeng/agenttrace-console) |
-| **Campus Helper Network** | 校园互助网络 + 诈骗识别 | [在线](https://jiangjimeng.github.io/campus-helper-network/) · [仓库](https://github.com/jiangjimeng/campus-helper-network) |
-| **DraftBoard** | 结构化草稿与评审看板 | [在线](https://jiangjimeng.github.io/draftboard/) · [仓库](https://github.com/jiangjimeng/draftboard) |
+| 🎮 Signal Keeper | 守住信号，别让列车进错站 | [▶ 试玩](https://opengame.io/g/z6knykp3rz) |
+| 🛡️ SenseGuard Lab | 实验室温度 / 湿度 / 烟雾 / 门，一屏看全 | [在线项目页](https://devpost.com/software/senseguard-lab) |
+| 🧾 ActionLedger | 会议开完，账不能烂尾 | [项目页](https://devpost.com/software/actionledger) |
+| 🧭 AgentTrace Console | Agent 每一步做了什么，看得见 | [在线](https://jiangjimeng.github.io/agenttrace-console/) |
 
-## 🔧 硬件与视觉
+## 📦 Open source
 
-- **STM32 实验室门禁** — 毕业设计：密码识别 + 门禁控制
-- **K230 工厂表盘识别** — YOLOv8n 检测 + 几何读数，离线跑在边缘设备上
-- **STM32 + ESP8266 室温控制器** — 传感采集、联网上报、闭环控制
-- **智能密码锁 / Android 应用** — 移动端联网调试与控制
+| 仓库 | 是什么 | 栈 |
+|---|---|---|
+| [senseguard-lab](https://github.com/jiangjimeng/senseguard-lab) | IoT 实验室异常与门禁审计，确定性引擎 + 测试 | JavaScript |
+| [exposure-lin-factory](https://github.com/jiangjimeng/exposure-lin-factory) | 软件暴露后端，补丁计划与漏洞暴露 | JavaScript / Node |
+| [agenttrace-console](https://github.com/jiangjimeng/agenttrace-console) | AI Agent 执行轨迹与验证控制台 | JavaScript |
+| [campus-helper-network](https://github.com/jiangjimeng/campus-helper-network) | 校园互助网络 + 诈骗识别 | JavaScript |
+| [draftboard](https://github.com/jiangjimeng/draftboard) | 结构化草稿与评审看板 | JavaScript |
+| [actionledger-privacy](https://github.com/jiangjimeng/actionledger-privacy) | ActionLedger 隐私条款 | — |
 
-## 🧭 现在在做
+## 🧰 More tooling
 
-- 🤖 AI 活动与黑客松：解谜、预测、Agent 应用，持续参赛中
-- 🛰️ 把嵌入式设备接上 AI Agent：设备自己报告、自己告警、自己留账
-- 🎓 大四收尾：毕业设计 + 找第一份物联网 / 实施 / 技术支持方向的工作
+- 🔐 **STM32 实验室门禁** — 密码识别 + 门禁控制（毕业设计）
+- 📷 **K230 工厂表盘识别** — YOLOv8n 检测 + 几何读数，离线跑在边缘设备上
+- 🌡️ **STM32 + ESP8266 室温控制器** — 传感采集、联网上报、闭环控制
+- 🔑 **智能密码锁** — 嵌入式控制 + 移动端联网调试
+- 📱 **Android 应用** — 移动应用联网调试与控制
 
-## 📬 联系
+## 🌐 Web / backend / MVP
+
+- 🧭 **[AgentTrace Console](https://jiangjimeng.github.io/agenttrace-console/)** — Agent 执行轨迹、验证与回放
+- 🤝 **[Campus Helper Network](https://jiangjimeng.github.io/campus-helper-network/)** — 校园互助 + 诈骗识别
+- 📝 **[DraftBoard](https://jiangjimeng.github.io/draftboard/)** — 结构化草稿与评审看板
+- ⚙️ **Exposure 后端** — 版本、漏洞、补丁计划的服务层
+
+## 📊 GitHub activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jiangjimeng&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jiangjimeng&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026)
+![GitHub Streak](https://streak-stats.demolab.com?user=jiangjimeng&theme=tokyonight&hide_border=true&background=0B1026)
+
+</div>
+
+## 🧭 What I'm doing now
+
+- 🎓 **大四收尾：毕业设计 + 找第一份物联网 / 实施 / 技术支持方向的工作**
+- 🏆 持续参赛：AI 黑客松、解谜与预测活动，自己排期、自己交付
+- 🔌 把硬件、IoT 和 AI Agent 拼成能落地的完整系统
+
+## 📬 Connect
 
 - GitHub：[@jiangjimeng](https://github.com/jiangjimeng)
 - 合作、实习机会、项目交流，欢迎在对应仓库开 Issue
 
 <div align="center">
 
-*Hardware first. Agents second. Ship it live.*
+![footer](https://capsule-render.vercel.app/api?type=waving&color=002FA7&height=120&section=footer&text=Hardware%20first.%20Agents%20second.%20Ship%20it%20live.&fontSize=20&fontColor=ffffff)
 
 </div>
