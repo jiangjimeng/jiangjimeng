@@ -25,9 +25,11 @@
 
 已经上线、发布或正式提交比赛的东西，不是练习仓库。
 
+- 🌍 **[Global Earth News](https://jiangjimeng.github.io/global-earth-news/)** — 转动地球看全球消息，打开链接就能玩
 - 🏙️ **[AI Office / AI 办公室](https://jiangjimeng.github.io/ai-office/)** — 华尔街纽交所 3D 场景：行人、车流、红绿灯、四季昼夜，打开链接就能逛
 - 🎮 **[Signal Keeper / 守信号](https://opengame.io/g/z6knykp3rz)** — 列车调度益智游戏：颜色对应站台，按键或点击扳道岔。OpenGame Game Jam #1 已发布参赛（SUB-19058）
-- 🧾 **[ActionLedger](https://devpost.com/software/actionledger)** — Confluence 会议账本：决策、负责人、截止日期，未派单任务自动标记评分。Atlassian Forge + Rovo Agent + MCP，Codegeist 2026 已提交
+- 🧾 **[ActionLedger](https://devpost.com/software/actionledger)** — Confluence 会议账本：决策、负责人、截止日期，未
+- 派单任务自动标记评分。Atlassian Forge + Rovo Agent + MCP，Codegeist 2026 已提交
 - 🛡️ **[SenseGuard Lab](https://devpost.com/software/senseguard-lab)** — IoT 实验室异常与门禁审计：STM32 节点模拟、实时图表、健康分、告警账本、CSV 导出。GenHacks 已提交 · [仓库](https://github.com/jiangjimeng/senseguard-lab)
 - 🔎 **[Exposure](https://github.com/jiangjimeng/exposure-lin-factory)** — 软件暴露后端：部署版本、漏洞公告暴露、每日补丁计划。Dark Factory 已提交
 
@@ -41,10 +43,12 @@
 
 | 项目 | 一眼看懂 | 入口 |
 |---|---|---|
+| 🌍 Global Earth News | 转动地球看全球消息 | [▶ 打开玩](https://jiangjimeng.github.io/global-earth-news/) | 
 | 🏙️ AI Office | 华尔街 3D 街景，行人车流四季昼夜 | [▶ 打开逛](https://jiangjimeng.github.io/ai-office/) |
 | 🎮 Signal Keeper | 守住信号，别让列车进错站 | [▶ 试玩](https://opengame.io/g/z6knykp3rz) |
 | 🛡️ SenseGuard Lab | 实验室温度 / 湿度 / 烟雾 / 门，一屏看全 | [在线项目页](https://devpost.com/software/senseguard-lab) |
 | 🧾 ActionLedger | 会议开完，账不能烂尾 | [项目页](https://devpost.com/software/actionledger) |
+
 | 🧭 AgentTrace Console | Agent 每一步做了什么，看得见 | [在线](https://jiangjimeng.github.io/agenttrace-console/) |
 
 ## 📦 Open source
