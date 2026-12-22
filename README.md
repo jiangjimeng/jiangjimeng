@@ -48,7 +48,6 @@
 | 🎮 Signal Keeper | 守住信号，别让列车进错站 | [▶ 试玩](https://opengame.io/g/z6knykp3rz) |
 | 🛡️ SenseGuard Lab | 实验室温度 / 湿度 / 烟雾 / 门，一屏看全 | [在线项目页](https://devpost.com/software/senseguard-lab) |
 | 🧾 ActionLedger | 会议开完，账不能烂尾 | [项目页](https://devpost.com/software/actionledger) |
-
 | 🧭 AgentTrace Console | Agent 每一步做了什么，看得见 | [在线](https://jiangjimeng.github.io/agenttrace-console/) |
 
 ## 📦 Open source
