@@ -13,8 +13,8 @@
 ![Python](https://img.shields.io/badge/Python-002FA7?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-002FA7?style=for-the-badge&logo=javascript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-002FA7?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-002FA7?style=for-the-badge&logo=openjdk&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-002FA7?style=for-the-badge&logo=yolo&logoColor=white)
+![Java](https://img.shields.io/badge/Java-002FA7?style=for-the-badge)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-002FA7?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-002FA7?style=for-the-badge&logo=android&logoColor=white)
 
 </div>
