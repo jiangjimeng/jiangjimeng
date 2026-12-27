@@ -82,8 +82,8 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jiangjimeng&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jiangjimeng&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jiangjimeng&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jiangjimeng&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026)
 ![GitHub Streak](https://streak-stats.demolab.com?user=jiangjimeng&theme=tokyonight&hide_border=true&background=0B1026)
 
 </div>
